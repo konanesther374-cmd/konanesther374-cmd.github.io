@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esther Konan | AI & Data Developer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #0b0b0f; color: #ffffff; padding: 30px 15px; display: flex; justify-content: center; }
+        .container { max-width: 1000px; width: 100%; display: flex; flex-direction: column; gap: 20px; }
+        
+        /* En-tête Hero */
+        .hero { background: #14141c; border-radius: 24px; padding: 40px; border: 1px solid #262636; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+        .hero-text h1 { font-size: 3.5rem; font-weight: 900; line-height: 0.95; color: #a855f7; text-transform: uppercase; letter-spacing: -2px; }
+        .hero-text h1 span { color: #ffffff; display: block; }
+        .hero-text p { margin-top: 15px; color: #a1a1aa; font-size: 1.1rem; max-width: 450px; }
+        .badge { display: inline-block; background: rgba(168, 85, 247, 0.15); color: #c084fc; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; margin-bottom: 15px; border: 1px solid #a855f7; }
+        .hero-img { width: 220px; height: 260px; border-radius: 20px; object-fit: cover; border: 3px solid #a855f7; box-shadow: 0 0 30px rgba(168, 85, 247, 0.3); }
+
+        /* Grille Bento */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+        .card { background: #14141c; border-radius: 20px; padding: 25px; border: 1px solid #262636; transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); border-color: #a855f7; }
+        .card h3 { color: #c084fc; margin-bottom: 10px; font-size: 1.1rem; text-transform: uppercase; }
+        .card p { color: #a1a1aa; font-size: 0.95rem; line-height: 1.5; }
+        .num { font-size: 2rem; font-weight: 800; color: #ffffff; margin-bottom: 5px; }
+
+        /* Bloc Violet Contact */
+        .cta-card { background: linear-gradient(135deg, #9333ea, #6b21a8); border-radius: 20px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; }
+        .cta-card h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 10px; }
+        .btn { display: inline-block; background: #0b0b0f; color: #ffffff; text-decoration: none; padding: 12px 24px; border-radius: 12px; font-weight: bold; margin-top: 15px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Haut de page -->
+        <div class="hero">
+            <div class="hero-text">
+                <div class="badge">● DISPONIBLE POUR PROJETS & STAGES</div>
+                <h1>ESTHER KONAN<span>AI DEVELOPER</span></h1>
+                <p>Étudiante en L2 Informatique passionnée par l'Intelligence Artificielle, le développement Python et la création de solutions sécurisées.</p>
+            </div>
+            <img src="photo.jpg" alt="Esther Konan" class="hero-img">
+        </div>
+
+        <!-- Ce que je fais -->
+        <div class="grid">
+            <div class="card">
+                <div class="num">01</div>
+                <h3>Python & IA</h3>
+                <p>Apprentissage du Machine Learning, logique algorithmique et automatisation de tâches intelligentes.</p>
+            </div>
+            <div class="card">
+                <div class="num">02</div>
+                <h3>Développement Web</h3>
+                <p>Création d'interfaces modernes et structurées en HTML5, CSS3 et bases de données.</p>
+            </div>
+            <div class="card">
+                <div class="num">03</div>
+                <h3>Environnement Linux</h3>
+                <p>Maîtrise du terminal Ubuntu, gestion de versions avec Git et hébergement sur GitHub.</p>
+            </div>
+            <div class="card">
+                <div class="num">04</div>
+                <h3>Sécurité & Rigueur</h3>
+                <p>Bonnes pratiques de protection des données et structuration propre du code.</p>
+            </div>
+        </div>
+
+        <!-- Bas de page -->
+        <div class="grid">
+            <div class="card">
+                <h3>Mes Outils</h3>
+                <p>🐍 Python • 🐧 Ubuntu Linux • 💻 VS Code • 🐙 Git & GitHub • 🌐 HTML / CSS</p>
+            </div>
+            <div class="cta-card">
+                <div>
+                    <h2>CONSTRUISONS L'AVENIR ENSEMBLE ✨</h2>
+                    <p>Retrouve mes prochains projets d'Intelligence Artificielle et mes exercices de code ici.</p>
+                </div>
+                <a href="mailto:konanesther@gmail.com" class="btn">ME CONTACTER ↗</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
