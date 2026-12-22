@@ -1,86 +1,126 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Esther Konan | AI & Data Developer</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
-        body { background-color: #0b0b0f; color: #ffffff; padding: 30px 15px; display: flex; justify-content: center; }
-        .container { max-width: 1000px; width: 100%; display: flex; flex-direction: column; gap: 20px; }
-        
-        /* En-tête Hero */
-        .hero { background: #14141c; border-radius: 24px; padding: 40px; border: 1px solid #262636; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
-        .hero-text h1 { font-size: 3.5rem; font-weight: 900; line-height: 0.95; color: #a855f7; text-transform: uppercase; letter-spacing: -2px; }
-        .hero-text h1 span { color: #ffffff; display: block; }
-        .hero-text p { margin-top: 15px; color: #a1a1aa; font-size: 1.1rem; max-width: 450px; }
-        .badge { display: inline-block; background: rgba(168, 85, 247, 0.15); color: #c084fc; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; margin-bottom: 15px; border: 1px solid #a855f7; }
-        .hero-img { width: 220px; height: 260px; border-radius: 20px; object-fit: cover; border: 3px solid #a855f7; box-shadow: 0 0 30px rgba(168, 85, 247, 0.3); }
-
-        /* Grille Bento */
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
-        .card { background: #14141c; border-radius: 20px; padding: 25px; border: 1px solid #262636; transition: transform 0.2s; }
-        .card:hover { transform: translateY(-5px); border-color: #a855f7; }
-        .card h3 { color: #c084fc; margin-bottom: 10px; font-size: 1.1rem; text-transform: uppercase; }
-        .card p { color: #a1a1aa; font-size: 0.95rem; line-height: 1.5; }
-        .num { font-size: 2rem; font-weight: 800; color: #ffffff; margin-bottom: 5px; }
-
-        /* Bloc Violet Contact */
-        .cta-card { background: linear-gradient(135deg, #9333ea, #6b21a8); border-radius: 20px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; }
-        .cta-card h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 10px; }
-        .btn { display: inline-block; background: #0b0b0f; color: #ffffff; text-decoration: none; padding: 12px 24px; border-radius: 12px; font-weight: bold; margin-top: 15px; text-align: center; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esther Konan - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <!-- Haut de page -->
-        <div class="hero">
-            <div class="hero-text">
-                <div class="badge">● DISPONIBLE POUR PROJETS & STAGES</div>
-                <h1>ESTHER KONAN<span>AI DEVELOPER</span></h1>
-                <p>Étudiante en L2 Informatique passionnée par l'Intelligence Artificielle, le développement Python et la création de solutions sécurisées.</p>
-            </div>
-            <img src="photo.jpg" alt="Esther Konan" class="hero-img">
-        </div>
 
-        <!-- Ce que je fais -->
-        <div class="grid">
-            <div class="card">
-                <div class="num">01</div>
-                <h3>Python & IA</h3>
-                <p>Apprentissage du Machine Learning, logique algorithmique et automatisation de tâches intelligentes.</p>
-            </div>
-            <div class="card">
-                <div class="num">02</div>
-                <h3>Développement Web</h3>
-                <p>Création d'interfaces modernes et structurées en HTML5, CSS3 et bases de données.</p>
-            </div>
-            <div class="card">
-                <div class="num">03</div>
-                <h3>Environnement Linux</h3>
-                <p>Maîtrise du terminal Ubuntu, gestion de versions avec Git et hébergement sur GitHub.</p>
-            </div>
-            <div class="card">
-                <div class="num">04</div>
-                <h3>Sécurité & Rigueur</h3>
-                <p>Bonnes pratiques de protection des données et structuration propre du code.</p>
-            </div>
-        </div>
+<header>
+  <nav>
+    <a href="#" class="logo">Esther<span>K.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="burger" id="burger">☰</div>
+  </nav>
+</header>
 
-        <!-- Bas de page -->
-        <div class="grid">
-            <div class="card">
-                <h3>Mes Outils</h3>
-                <p>🐍 Python • 🐧 Ubuntu Linux • 💻 VS Code • 🐙 Git & GitHub • 🌐 HTML / CSS</p>
-            </div>
-            <div class="cta-card">
-                <div>
-                    <h2>CONSTRUISONS L'AVENIR ENSEMBLE ✨</h2>
-                    <p>Retrouve mes prochains projets d'Intelligence Artificielle et mes exercices de code ici.</p>
-                </div>
-                <a href="mailto:konanesther@gmail.com" class="btn">ME CONTACTER ↗</a>
-            </div>
-        </div>
+<!-- ACCUEIL -->
+<section id="accueil" class="hero">
+  <div class="hero-text">
+    <p class="hello">👋 Bonjour, moi c'est</p>
+    <h1>ESTHER <span>KONAN</span></h1>
+    <h2>Je suis <span class="typing" id="typing"></span></h2>
+    <p class="desc">Étudiante en 2ème année d'Informatique à l'Université Polytechnique de Bingerville. J'aime transformer des idées en sites web beaux et utiles.</p>
+    <div class="btns">
+      <a href="#projets" class="btn btn-rose">Voir mes projets</a>
+      <a href="#contact" class="btn btn-outline">Me contacter</a>
     </div>
+  </div>
+  <div class="hero-card">
+    <img src="logo.png" class="logo-img" alt="Mon logo Esther Konan">
+    <div class="code-box">
+      <div class="dots"><span></span><span></span><span></span></div>
+      <p><span class="c-pink">const</span> <span class="c-blue">esther</span> = {</p>
+      <p>&nbsp;&nbsp;prenom: <span class="c-green">"Esther"</span>,</p>
+      <p>&nbsp;&nbsp;passion: <span class="c-green">"Code & Design"</span>,</p>
+      <p>&nbsp;&nbsp;reve: <span class="c-green">"Devenir Dev Full-Stack"</span></p>
+      <p>};</p>
+    </div>
+    <div class="badge">💻 Disponible pour stage</div>
+  </div>
+</section>
+
+<!-- A PROPOS -->
+<section id="apropos">
+  <h2 class="titre">À <span>propos</span></h2>
+  <div class="apropos-box">
+    <img src="moi.jpg" class="ma-photo" alt="Photo de Esther Konan">
+    <div>
+      <h3>Qui suis-je ?</h3>
+      <p>Je m'appelle <b>Esther Konan</b>. Je suis une étudiante passionnée par l'informatique, le web et la création. J'aime apprendre, créer des projets et relever des défis.</p>
+      <p>Mon objectif : devenir une développeuse qui crée des sites que les gens aiment utiliser.</p>
+      <div class="infos">
+        <p><b>📍 Ville :</b> Bingerville , Côte d'Ivoire</p>
+        <p><b>🎓 Études :</b> 2ème année Informatique</p>
+        <p><b>💡 Devise :</b> "Le code, c'est ma façon de créer."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETENCES -->
+<section id="competences">
+  <h2 class="titre">Mes <span>Compétences</span></h2>
+  <div class="skills">
+    <div class="skill-card"><span>🌐</span><h3>HTML</h3><div class="bar"><div style="width:90%"></div></div><p>90%</p></div>
+    <div class="skill-card"><span>🎨</span><h3>CSS</h3><div class="bar"><div style="width:85%"></div></div><p>85%</p></div>
+    <div class="skill-card"><span>⚡</span><h3>JavaScript</h3><div class="bar"><div style="width:70%"></div></div><p>70%</p></div>
+    <div class="skill-card"><span>🐍</span><h3>Python</h3><div class="bar"><div style="width:65%"></div></div><p>65%</p></div>
+    <div class="skill-card"><span>🗄️</span><h3>SQL / BDD</h3><div class="bar"><div style="width:60%"></div></div><p>60%</p></div>
+    <div class="skill-card"><span>🎨</span><h3>Canva / Design</h3><div class="bar"><div style="width:88%"></div></div><p>88%</p></div>
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projets">
+  <h2 class="titre">Mes <span>Projets</span></h2>
+  <div class="projets">
+    <div class="projet-card">
+      <div class="projet-top p1">🌸</div>
+      <h3>Site de Beauté</h3>
+      <p>Un site élégant pour présenter des produits de beauté, avec galerie et formulaire.</p>
+      <span class="tag">HTML - CSS - JS</span>
+    </div>
+    <div class="projet-card">
+      <div class="projet-top p2">🛒</div>
+      <h3>Boutique en ligne</h3>
+      <p>Mini boutique avec panier, recherche et page produit. Simple et rapide.</p>
+      <span class="tag">HTML - CSS - JS</span>
+    </div>
+    <div class="projet-card">
+      <div class="projet-top p3">📚</div>
+      <h3>App de Révision</h3>
+      <p>Une application pour réviser ses cours avec quiz et suivi de progression.</p>
+      <span class="tag">JS - Python</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="titre">Me <span>Contacter</span></h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Ton nom" required>
+    <input type="email" placeholder="Ton email" required>
+    <textarea placeholder="Ton message..." rows="4" required></textarea>
+    <button type="submit" class="btn btn-rose">Envoyer le message 💌</button>
+    <p id="msgOK"></p>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Esther Konan - Fait avec ❤️ et beaucoup de code</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
